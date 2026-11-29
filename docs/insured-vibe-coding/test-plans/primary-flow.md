@@ -16,3 +16,5 @@ App under test: `npm run dev -- --host 127.0.0.1`
 | 10 | Structure: prior research | Open prior research | Projects, theses, articles, and companies are repeatable tables; synthesis is narrative | ✅ |
 | 11 | Recovery: visible blockers | Leave required fields blank and navigate past setup | Error rail remains visible on later screens and links back to relevant section | ✅ |
 | 12 | Artifact: seeded full proposal | Fill representative Persian data across all sections; export final | Downloaded HTML includes all major headings, tables, RTL metadata, signatures, and Persian values | ✅ |
+| 13 | Artifact: document rendering | Open downloaded HTML directly | Cover, section hierarchy, styled tables, A4 print CSS, Gantt, and signature cards are visible in the recipient file | ✅ |
+| 14 | Artifact: signature images | Use filled demo and inspect generated HTML | Four embedded signature image elements are present; empty states remain explicit for unsigned roles | ✅ |
