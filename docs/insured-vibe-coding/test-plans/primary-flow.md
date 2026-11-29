@@ -18,3 +18,5 @@ App under test: `npm run dev -- --host 127.0.0.1`
 | 12 | Artifact: seeded full proposal | Fill representative Persian data across all sections; export final | Downloaded HTML includes all major headings, tables, RTL metadata, signatures, and Persian values | ✅ |
 | 13 | Artifact: document rendering | Open downloaded HTML directly | Cover, section hierarchy, styled tables, A4 print CSS, Gantt, and signature cards are visible in the recipient file | ✅ |
 | 14 | Artifact: signature images | Use filled demo and inspect generated HTML | Four embedded signature image elements are present; empty states remain explicit for unsigned roles | ✅ |
+| 15 | Rich content: Markdown/HTML input | Open Koosha source mode and visit proposal section | Markdown tables/headings/lists render as formatted HTML preview; raw pipes are not visible | ✅ |
+| 16 | Rich content: export | Export Koosha source mode | Output contains semantic headings/tables and sanitized content, not escaped Markdown text | ✅ |
