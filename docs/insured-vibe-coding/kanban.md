@@ -1,9 +1,9 @@
 # Build kanban — TINET ICT proposal form
 
-_Last updated: 2026-11-29. Next action: keep typed dates and complete proposal export QA current._
+_Last updated: 2026-11-29. Next action: product-owner review of the filled demo against the supplied template._
 
 ## Doing
-- None — implementation and seeded export verification complete; next action is product-owner review of template fidelity against the source document.
+- None — implementation and deterministic filled-demo export verification complete; next action is product-owner review of template fidelity against the source document.
 
 ## Todo
 - Expand template coverage — add remaining repeatable background/research rows
