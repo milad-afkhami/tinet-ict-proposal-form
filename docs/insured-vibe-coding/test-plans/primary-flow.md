@@ -20,3 +20,5 @@ App under test: `npm run dev -- --host 127.0.0.1`
 | 14 | Artifact: signature images | Use filled demo and inspect generated HTML | Four embedded signature image elements are present; empty states remain explicit for unsigned roles | ✅ |
 | 15 | Rich content: Markdown/HTML input | Open Koosha source mode and visit proposal section | Markdown tables/headings/lists render as formatted HTML preview; raw pipes are not visible | ✅ |
 | 16 | Rich content: export | Export Koosha source mode | Output contains semantic headings/tables and sanitized content, not escaped Markdown text | ✅ |
+| 17 | HTML input: visual editor | Open the proposal section on the deployed Pages app | Rich fields expose formatting tools and editable contenteditable surfaces | ✅ |
+| 18 | HTML input: source mode | Toggle `ویرایش HTML / Markdown` | A source textarea appears and updates the formatted preview safely | ✅ |
