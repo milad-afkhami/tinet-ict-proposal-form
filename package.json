@@ -9,6 +9,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@ckeditor/ckeditor5-build-classic": "^41.4.2",
+    "@ckeditor/ckeditor5-react": "^12.0.0",
     "@tailwindcss/vite": "latest",
     "@vitejs/plugin-react": "latest",
     "daisyui": "^5.7.50",
