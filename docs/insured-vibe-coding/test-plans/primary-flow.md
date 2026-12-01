@@ -22,3 +22,5 @@ App under test: `npm run dev -- --host 127.0.0.1`
 | 16 | Rich content: export | Export Koosha source mode | Output contains semantic headings/tables and sanitized content, not escaped Markdown text | ✅ |
 | 17 | HTML input: visual editor | Open the proposal section on the deployed Pages app | Rich fields expose formatting tools and editable contenteditable surfaces | ✅ |
 | 18 | HTML input: source mode | Toggle `ویرایش HTML / Markdown` | A source textarea appears and updates the formatted preview safely | ✅ |
+| 19 | Package editor: CKEditor | Open Koosha proposal section on Pages | CKEditor application surfaces render with heading, bold, italic, link, list, table, undo, and redo toolbar controls | ✅ |
+| 20 | Package editor: live content | Inspect editor body and preview | Proposal text is editable in CKEditor and remains visible in the formatted preview | ✅ |
